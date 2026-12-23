@@ -22,6 +22,8 @@ label{font-size:14px;color:var(--s);display:grid;gap:4px}.kul{display:grid;grid-
 .kart{position:absolute;left:8px;right:8px;bottom:calc(var(--al) + 8px);max-width:460px;margin:auto;background:var(--p2);border:1.5px solid var(--m);border-radius:14px;padding:12px 14px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
 .kart h3{font-size:21px;padding-right:44px}.kart p{margin:4px 0 0;font-size:14.5px;color:var(--s)}.kart .x{position:absolute;right:6px;top:6px;min-height:40px;width:40px;padding:0;border-color:transparent;background:none;font-size:18px}
 .sira{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;margin-top:10px}.kisi{display:grid;gap:6px;margin-top:8px}.kisi button{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;font-weight:600;text-align:left}.kisi small{font-weight:400;color:var(--s)}
+.dort{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:9px}.dort button{padding:4px 6px;font-size:14.5px}
+.kutu.gen{padding:16px 12px}.kutu.gen h2{font-size:25px}.pzr{display:grid;gap:5px;margin:8px 0}.pzr>div{display:grid;grid-template-columns:1fr 34px 74px 74px;gap:6px;align-items:center;text-align:left}.pzr b{font-size:15px;line-height:1.15;display:block}.pzr small{color:var(--s);font-size:12.5px}.pzr small.u{color:#8fe59a}.pzr small.a{color:#ffd75a}.pzr i{font-style:normal;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}.kutu .pzr button{margin:0;min-height:42px;padding:2px;font-size:13.5px;line-height:1.15}.kutu .pzr.as>div{grid-template-columns:1fr 34px 120px}.gs{font-variant-numeric:tabular-nums}
 .sozler{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}.sozler button{font-size:14px;min-height:42px;padding:4px 6px}
 #bild{position:fixed;left:50%;transform:translateX(-50%);top:calc(var(--ut) + 72px);z-index:60;max-width:90%;background:#120c07ee;border:1px solid var(--mk);border-radius:12px;padding:8px 14px;font-size:15px;text-align:center;opacity:0;transition:opacity .2s;pointer-events:none}#bild.ac{opacity:1}
 .pen{position:fixed;inset:0;z-index:50;background:rgba(5,14,32,.7);display:grid;place-items:center;padding:16px}.kutu{width:100%;max-width:400px;background:var(--p);border:2px solid var(--m);outline:1px solid var(--mk);outline-offset:-8px;border-radius:16px;padding:22px 20px;text-align:center}.kutu h2{font-size:31px;line-height:1.1}.kutu p{margin:10px 0}.kutu button{width:100%;margin-top:8px;min-height:50px}
@@ -56,11 +58,11 @@ td .lb{display:inline;width:auto;min-height:40px;padding:4px 6px 4px 0;margin:0;
 <button type="button" class="ana" id="ac">Oda aç</button><div class="iki"><input id="kod" maxlength="5" autocomplete="off" autocapitalize="characters" placeholder="Oda kodu" aria-label="Oda kodu"><button id="gir">Odaya gir</button></div>
 <button type="button" id="don" hidden></button><p class="not" id="gnot" role="status"></p></form></main>
 <section id="yarat" class="ek" hidden></section><section id="armaek" class="ek" hidden></section>
-<section id="harita" class="ek" hidden><canvas id="dunya" aria-label="Ortak harita"></canvas><div class="ust"><div><b id="hkod"></b></div><span id="hbil"></span><button id="odabtn">Oda</button></div><div id="kart" class="kart" hidden></div></section>
+<section id="harita" class="ek" hidden><canvas id="dunya" aria-label="Ortak harita"></canvas><div class="ust"><div><b id="hkod"></b></div><span id="hbil"></span><button id="ailebtn">Aile</button><button id="odabtn">Oda</button></div><div id="kart" class="kart" hidden></div></section>
 <section id="savas" class="ek" hidden><canvas id="alan" aria-label="Savaş alanı"></canvas><div id="yazi" role="status"></div>
 <div id="svust"><div class="yv"><span class="yy"><canvas id="yb" data-gor="" data-bak="yuz"></canvas><canvas id="ab" class="arma" data-ar=""></canvas></span><div><b id="nb">0</b><span id="adb"></span><i class="bar"><i id="cb"></i></i></div></div><div id="svfaz"></div><div class="yv d"><div><b id="nd">0</b><span id="add"></span><i class="bar"><i id="cd"></i></i></div><span class="yy"><canvas id="yd" data-gor="" data-bak="yuz"></canvas><canvas id="ad2" class="arma" data-ar=""></canvas></span></div></div>
 <canvas id="kucuk" width="208" height="188" aria-label="Küçük harita"></canvas><button id="cekil">Geri çekil</button>
 <div id="svalt"><div id="ipucu"><span></span></div><div id="emir"></div><div id="birlik"></div></div></section>
 <div id="pen" class="pen" hidden></div><div id="bild" role="status"></div>
-<script src="oda6aa1b2.js"></script>
+<script src="o92f028f5.js"></script>
 </body></html>
